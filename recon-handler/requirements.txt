@@ -1,0 +1,20 @@
+# Cloud Infrastructure
+functions-framework==3.*
+google-cloud-storage
+google-cloud-bigquery
+google-auth
+
+# AI & Vertex
+# Essential for Gemini 2.5 Flash and Vertex AI logic
+google-cloud-aiplatform>=1.60.0
+
+# Date handling
+python-dateutil
+
+# Google APIs (Drive, Sheets, and Auth helpers)
+google-api-python-client==2.115.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0
+
+# PDF Processing (NEW - Required for the Recon Handler folder merging)
+PyPDF2>=3.0.0
